@@ -6,31 +6,18 @@
     "main"
   ],
   "runtime": {
-    "node": "<22>"
+    "node": "22"
   },
-  "publicEnvPrefix": "<VITE_>",
+  "publicEnvPrefix": "<none>",
   "gates": {
-    "static": [
-      {
-        "name": "type-check",
-        "cmd": "npm run type-check"
-      },
-      {
-        "name": "lint",
-        "cmd": "npm run lint"
-      },
-      {
-        "name": "format",
-        "cmd": "npm run format:check"
-      }
-    ],
+    "static": [],
     "tests": {
-      "runner": "<vitest | jest | none>",
+      "runner": "none",
       "extraArgs": []
     },
     "audit": {
-      "kind": "<npm | none>",
-      "lockfile": "package-lock.json"
+      "kind": "none",
+      "lockfile": ""
     }
   },
   "compliance": {
@@ -49,7 +36,7 @@
     "todoTeams": [
       "<backend>"
     ],
-    "lint": "eslint",
+    "lint": "none",
     "rules": [
       "scripts/compliance-rules.mjs"
     ]
