@@ -10,42 +10,23 @@ I build enterprise web applications with **React and TypeScript**, with a focus 
 
 ## 🛠️ Tech stack
 
-**Frontend**<br>
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat&logo=mui&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
+**Frontend Development**<br>
+![React, TypeScript, JavaScript, Vue.js, Tailwind CSS, Sass, Redux, Material UI](https://skillicons.dev/icons?i=react,ts,js,vue,tailwind,sass,redux,materialui&theme=dark)
 
-**Backend**<br>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+**Backend Development**<br>
+![Node.js, Express, C#, .NET / ASP.NET Core](https://skillicons.dev/icons?i=nodejs,express,cs,dotnet&theme=dark)
 
-**Data & APIs**<br>
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat&logo=reactquery&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-555555?style=flat)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
+**Database & APIs**<br>
+![PostgreSQL, Firebase, Supabase](https://skillicons.dev/icons?i=postgres,firebase,supabase&theme=dark)<br>
+<sub>Also: TanStack Query · REST APIs · SQL</sub>
 
-**Testing & QA**<br>
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
-![Testing Library](https://img.shields.io/badge/React_Testing_Library-E33332?style=flat&logo=testinglibrary&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)<br>
-Functional testing · test case development · defect investigation · bug reporting
+**Testing & Quality Assurance**<br>
+![Vitest, Jest, Postman](https://skillicons.dev/icons?i=vitest,jest,postman&theme=dark)<br>
+<sub>Also: React Testing Library · Playwright · functional testing · test case development · defect investigation · bug reporting</sub>
 
-**Tools**<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+**Tools & Workflow**<br>
+![Git, GitHub, GitHub Actions, Visual Studio Code, Vite, Figma](https://skillicons.dev/icons?i=git,github,githubactions,vscode,vite,figma&theme=dark)<br>
+<sub>Also: Claude Code</sub>
 
 ---
 
