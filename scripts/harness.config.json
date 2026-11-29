@@ -1,0 +1,70 @@
+{
+  "$comment": "AI harness settings for this repo. The installer pre-fills what it can detect; replace every <placeholder>. Read by scripts/*.mjs, scripts/tracker/* and .claude/hooks/*.",
+  "project": "grivaustria",
+  "baseBranch": "main",
+  "protectedBranches": [
+    "main"
+  ],
+  "runtime": {
+    "node": "22"
+  },
+  "publicEnvPrefix": "<none>",
+  "gates": {
+    "static": [],
+    "tests": {
+      "runner": "none",
+      "extraArgs": []
+    },
+    "audit": {
+      "kind": "none",
+      "lockfile": ""
+    }
+  },
+  "compliance": {
+    "sourceDirs": [
+      "src/"
+    ],
+    "extensions": [
+      ".ts",
+      ".tsx",
+      ".js",
+      ".jsx",
+      ".mjs",
+      ".css"
+    ],
+    "maxLines": 500,
+    "todoTeams": [
+      "<backend>"
+    ],
+    "lint": "none",
+    "rules": [
+      "scripts/compliance-rules.mjs"
+    ]
+  },
+  "format": {
+    "cmd": "npx prettier --write",
+    "extensions": [
+      ".ts",
+      ".tsx",
+      ".js",
+      ".jsx",
+      ".json",
+      ".css",
+      ".md"
+    ]
+  },
+  "tracker": {
+    "kind": "github",
+    "github": {
+      "repo": "grivaustria/grivaustria"
+    },
+    "ado": {
+      "organization": "<org>",
+      "project": "<project>",
+      "repos": [
+        "<repo>"
+      ],
+      "patFile": ".harness-secrets/ado.env"
+    }
+  }
+}
