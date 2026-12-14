@@ -6,7 +6,7 @@
 
 **Software Developer** · Frontend · Quality Engineering · AI-assisted development
 
-I'm a software developer focused on frontend engineering. I build enterprise applications with **React and TypeScript**, and I care about clean architecture, fast pages and software that holds up in testing. I also work across the stack when it unblocks a feature, and I build AI-assisted workflows with **Claude Code** that take a user story through spec, code, tests and documentation.
+I'm a software developer focused on the frontend. I work mostly with **React and TypeScript** on business applications, and I also write tests and do some backend work when a feature needs it.
 
 🎓 BS Information Technology (Web and Mobile Application), FEU Institute of Technology – Manila · 2020–2024
 📍 Philippines
@@ -46,12 +46,10 @@ flowchart LR
     F --> G[Docs & handover]
 ```
 
-<sub>Each step runs on a Claude Code harness I built: custom skills and workflows for analysis, implementation, testing and documentation.</sub>
-
-- **Architecture:** application structure, reusable components and API design. For example, I split a large React/TypeScript codebase into isolated feature modules with shared components.
-- **Development:** features delivered end to end. I step into backend work when that keeps the frontend moving.
-- **Quality assurance:** unit and integration tests, debugging and validation, with Vitest, React Testing Library and pre-commit gates.
-- **Optimization:** performance, caching and API efficiency. For example, I cut page load from about 3 minutes to under 5 seconds with server-side pagination.
+- **Architecture:** organizing code into feature modules with shared, reusable components.
+- **Development:** building features end to end, including backend work when a feature needs it.
+- **Quality:** unit and integration tests with Vitest and React Testing Library, plus pre-commit checks.
+- **Performance:** keeping pages fast with server-side pagination and fetching data only when it's needed.
 
 ---
 
