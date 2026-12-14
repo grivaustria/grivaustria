@@ -75,7 +75,7 @@ flowchart LR
 ## 💼 Experience
 
 <details open>
-<summary><b>Software Developer</b> · Systems and Software Consulting Group, Inc. · <i>May 2026 – Nov 2026</i></summary>
+<summary><b>Systems and Software Consulting Group, Inc.</b> (Software Developer) | May 2026 - Nov 2026</summary>
 <br>
 
 - Restructured a React/TypeScript enterprise application into modular features with reusable components, which made it easier to maintain and to build several business-critical modules on.
@@ -89,7 +89,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>Front-End Developer</b> · Pro-Solutions Technology, Co. · <i>Sep 2025 – Mar 2026</i></summary>
+<summary><b>Pro-Solutions Technology, Co.</b> (Front-End Developer) | Sep 2025 - Mar 2026</summary>
 <br>
 
 - Refactored printing modules to send sequential API requests instead of one bulk fetch.
@@ -101,7 +101,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>Front-End Developer (Internship)</b> · Ravenwoods · <i>Apr 2024 – Jul 2024</i></summary>
+<summary><b>Ravenwoods</b> (Front-End Developer, Internship) | Apr 2024 - Jul 2024</summary>
 <br>
 
 - Built responsive Blade components, which made pages load about **30%** faster.
@@ -111,7 +111,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>User Interface Designer (Internship)</b> · LG Lopez Industrial Sales and Services, Inc. · <i>Apr 2024 – Jul 2024</i></summary>
+<summary><b>LG Lopez Industrial Sales and Services, Inc.</b> (User Interface Designer, Internship) | Apr 2024 - Jul 2024</summary>
 <br>
 
 - Redesigned the company landing page with a modern UI and a clearer user flow.
@@ -121,7 +121,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>Front End Developer & Quality Assurance Tester (Internship)</b> · Highly Succeed, Inc. · <i>Dec 2023 – Mar 2024</i></summary>
+<summary><b>Highly Succeed, Inc.</b> (Front End Developer & Quality Assurance Tester, Internship) | Dec 2023 - Mar 2024</summary>
 <br>
 
 - Built the front end of a responsive internal web app.
