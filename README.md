@@ -59,20 +59,16 @@ flowchart LR
 ![React, TypeScript, JavaScript, Vue.js, Tailwind CSS, Sass](https://skillicons.dev/icons?i=react,ts,js,vue,tailwind,sass&theme=dark)
 
 **Backend**<br>
-![Node.js, Express, C#, ASP.NET Core](https://skillicons.dev/icons?i=nodejs,express,cs,dotnet&theme=dark)<br>
-<sub>Also: REST APIs</sub>
+![Node.js, Express, C#, ASP.NET Core](https://skillicons.dev/icons?i=nodejs,express,cs,dotnet&theme=dark)
 
 **Data & APIs**<br>
-![Firebase, Supabase](https://skillicons.dev/icons?i=firebase,supabase&theme=dark)<br>
-<sub>Also: SQL · TanStack Query · data modeling</sub>
+![Firebase, Supabase](https://skillicons.dev/icons?i=firebase,supabase&theme=dark)
 
 **Testing & quality assurance**<br>
-![Vitest, Postman](https://skillicons.dev/icons?i=vitest,postman&theme=dark)<br>
-<sub>Also: React Testing Library · Playwright · functional testing · test case development · defect investigation · bug reporting</sub>
+![Vitest, Postman](https://skillicons.dev/icons?i=vitest,postman&theme=dark)
 
 **Tools & workflow**<br>
-![Git, GitHub, GitHub Actions, Vite, Figma](https://skillicons.dev/icons?i=git,github,githubactions,vite,figma&theme=dark)<br>
-<sub>Also: Claude Code · CI/CD · application architecture</sub>
+![Git, GitHub, GitHub Actions, Vite, Figma](https://skillicons.dev/icons?i=git,github,githubactions,vite,figma&theme=dark)
 
 ---
 
